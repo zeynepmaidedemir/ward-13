@@ -1,0 +1,4044 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1252409778247417684
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1252409778247417683}
+  m_Layer: 0
+  m_Name: House 2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1252409778247417683
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1252409778247417684}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 129.19768, y: 8.7092, z: 173.75728}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 1252409778019590993}
+  - {fileID: 1252409779077500616}
+  - {fileID: 1252409779005666150}
+  - {fileID: 1252409778913738308}
+  - {fileID: 1252409778946863235}
+  - {fileID: 1252409777839029221}
+  - {fileID: 1252409778594292680}
+  - {fileID: 1252409779010597122}
+  - {fileID: 1252409777526197235}
+  - {fileID: 1252409777015205108}
+  - {fileID: 1252409778980418241}
+  - {fileID: 1252409778566947026}
+  - {fileID: 1252409777514366152}
+  - {fileID: 1252409777303164268}
+  - {fileID: 1252409778822605165}
+  - {fileID: 1252409777273395403}
+  - {fileID: 1252409777523977556}
+  - {fileID: 1252409777818012482}
+  - {fileID: 1252409778249044107}
+  - {fileID: 1252409777239127708}
+  - {fileID: 1252409778543047904}
+  - {fileID: 1252409778012158748}
+  - {fileID: 1252409777116094281}
+  - {fileID: 1252409777332003749}
+  - {fileID: 1252409777523612901}
+  - {fileID: 1252409779027631263}
+  - {fileID: 1252409778146915373}
+  - {fileID: 1252409777066789257}
+  - {fileID: 1252409778923149765}
+  - {fileID: 1252409778057294023}
+  - {fileID: 1252409778505628309}
+  - {fileID: 1252409777279141211}
+  - {fileID: 1252409778372626870}
+  - {fileID: 1252409777231049365}
+  - {fileID: 1252409779063201567}
+  - {fileID: 1252409777701986385}
+  - {fileID: 1252409778945918497}
+  - {fileID: 1252409778034671391}
+  - {fileID: 1252409778425481964}
+  - {fileID: 1252409777395290034}
+  - {fileID: 1252409778274700510}
+  - {fileID: 1252409778333461222}
+  - {fileID: 1252409777777992777}
+  - {fileID: 1252409777806681197}
+  - {fileID: 1252409777028233599}
+  - {fileID: 1252409779143627925}
+  - {fileID: 1252409777134707804}
+  - {fileID: 1252409777370682076}
+  - {fileID: 1252409778217399922}
+  - {fileID: 1252409777592504811}
+  - {fileID: 1252409777277483715}
+  - {fileID: 1252409778527924700}
+  - {fileID: 1252409777402046826}
+  - {fileID: 1252409778042364689}
+  - {fileID: 1252409777558883849}
+  - {fileID: 1252409777174389464}
+  - {fileID: 1252409778092173288}
+  - {fileID: 1252409777675463930}
+  - {fileID: 1252409777694286328}
+  - {fileID: 1252409777365105939}
+  - {fileID: 1252409778671493765}
+  - {fileID: 1252409778277791852}
+  - {fileID: 1252409777174882040}
+  - {fileID: 1252409777496307468}
+  - {fileID: 1252409778179433384}
+  - {fileID: 1252409777685144447}
+  - {fileID: 1252409778863861324}
+  - {fileID: 1252409777476718030}
+  - {fileID: 1252409777312814901}
+  - {fileID: 1252409777330471301}
+  - {fileID: 1252409778764571824}
+  - {fileID: 1252409777027311369}
+  - {fileID: 1252409779034298915}
+  - {fileID: 1252409778445091192}
+  - {fileID: 1252409777155316751}
+  - {fileID: 1252409778825816193}
+  - {fileID: 1252409778556935430}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1252409777014814324
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_Name
+      value: House 2 Wall 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 15.032318
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1907997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.0472717
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.49999842
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.50000167
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.5000017
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.4999983
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_RootOrder
+      value: 9
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+--- !u!4 &1252409777015205108 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777014814324}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777027710345
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 794a7ca6b826dab4bb673dbf71d25500, type: 3}
+      propertyPath: m_Name
+      value: House 2 Top Middle Roof 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 794a7ca6b826dab4bb673dbf71d25500, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 15.032318
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 794a7ca6b826dab4bb673dbf71d25500, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 19.9998
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 794a7ca6b826dab4bb673dbf71d25500, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.9527283
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 794a7ca6b826dab4bb673dbf71d25500, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.000000015454324
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 794a7ca6b826dab4bb673dbf71d25500, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.707106
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 794a7ca6b826dab4bb673dbf71d25500, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.000000015454294
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 794a7ca6b826dab4bb673dbf71d25500, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071076
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 794a7ca6b826dab4bb673dbf71d25500, type: 3}
+      propertyPath: m_RootOrder
+      value: 71
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 794a7ca6b826dab4bb673dbf71d25500, type: 3}
+--- !u!4 &1252409777027311369 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 794a7ca6b826dab4bb673dbf71d25500,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777027710345}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777027834879
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 24
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 5.912323
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.4807997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -2.9872742
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.000000067055225
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.0000016006153
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 44
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409777028233599 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777027834879}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777066922761
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 18.042328
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1907997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 12.092728
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 27
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409777066789257 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777066922761}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777116218825
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 11.962326
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1907997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 12.092728
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 22
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409777116094281 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777116218825}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777134321372
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 22
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 5.912323
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.4807997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 9.012726
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.000000067055225
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.0000016006153
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 46
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409777134707804 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777134321372}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777155704463
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: edf0aacccc6120040844ce28232d8c8f, type: 3}
+      propertyPath: m_Name
+      value: House 2 Top End Roof 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: edf0aacccc6120040844ce28232d8c8f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 15.033325
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: edf0aacccc6120040844ce28232d8c8f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 19.8458
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: edf0aacccc6120040844ce28232d8c8f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 9.962723
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: edf0aacccc6120040844ce28232d8c8f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.000000015454324
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: edf0aacccc6120040844ce28232d8c8f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.707106
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: edf0aacccc6120040844ce28232d8c8f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.000000015454294
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: edf0aacccc6120040844ce28232d8c8f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071076
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: edf0aacccc6120040844ce28232d8c8f, type: 3}
+      propertyPath: m_RootOrder
+      value: 74
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: edf0aacccc6120040844ce28232d8c8f, type: 3}
+--- !u!4 &1252409777155316751 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: edf0aacccc6120040844ce28232d8c8f,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777155704463}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777174263896
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_Name
+      value: House 2 Roof Ledge 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 8.772324
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 12.170799
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 12.102722
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.49999836
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.49999952
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.50000167
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_RootOrder
+      value: 55
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+--- !u!4 &1252409777174389464 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777174263896}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777174756472
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 37
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 24.052322
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.070801
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.027282715
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 62
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409777174882040 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777174756472}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777230915605
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 12.086319
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1907997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.117279
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 33
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409777231049365 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777230915605}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777239518236
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_Name
+      value: House 2 X Wall 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 8.976318
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.215799
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 11.995728
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_RootOrder
+      value: 19
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+--- !u!4 &1252409777239127708 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777239518236}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777273520715
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_Name
+      value: House 2 X Wall 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 24.078323
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.215799
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -2.991272
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0000015462628
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.0000015497205
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_RootOrder
+      value: 15
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+--- !u!4 &1252409777273395403 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777273520715}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777277870147
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 32
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 12.082321
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.080801
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.117279
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 50
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409777277483715 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777277870147}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777279279067
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 24.072327
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1907997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.07428
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 31
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409777279141211 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777279279067}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777303556076
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_Name
+      value: House 2 X Wall 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 15.089325
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.215799
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.093277
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_RootOrder
+      value: 13
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+--- !u!4 &1252409777303164268 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777303556076}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777312681397
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: c6479c7dc4e8d15409fde32772e46abc, type: 3}
+      propertyPath: m_Name
+      value: House 2 Down End Left Roof 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: c6479c7dc4e8d15409fde32772e46abc, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 8.353317
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: c6479c7dc4e8d15409fde32772e46abc, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 14.809799
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: c6479c7dc4e8d15409fde32772e46abc, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -4.0582733
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: c6479c7dc4e8d15409fde32772e46abc, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.000000015454324
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: c6479c7dc4e8d15409fde32772e46abc, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.707106
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: c6479c7dc4e8d15409fde32772e46abc, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.000000015454296
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: c6479c7dc4e8d15409fde32772e46abc, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071076
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: c6479c7dc4e8d15409fde32772e46abc, type: 3}
+      propertyPath: m_RootOrder
+      value: 68
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: c6479c7dc4e8d15409fde32772e46abc, type: 3}
+--- !u!4 &1252409777312814901 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: c6479c7dc4e8d15409fde32772e46abc,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777312681397}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777330608901
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 62c909bdc2a44a3499bd6c78f69ba808, type: 3}
+      propertyPath: m_Name
+      value: House 2 Right down 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 62c909bdc2a44a3499bd6c78f69ba808, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 21.711319
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 62c909bdc2a44a3499bd6c78f69ba808, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 14.809799
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 62c909bdc2a44a3499bd6c78f69ba808, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.9527283
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 62c909bdc2a44a3499bd6c78f69ba808, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.000000015454324
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 62c909bdc2a44a3499bd6c78f69ba808, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.707106
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 62c909bdc2a44a3499bd6c78f69ba808, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.000000015454296
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 62c909bdc2a44a3499bd6c78f69ba808, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071076
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 62c909bdc2a44a3499bd6c78f69ba808, type: 3}
+      propertyPath: m_RootOrder
+      value: 69
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62c909bdc2a44a3499bd6c78f69ba808, type: 3}
+--- !u!4 &1252409777330471301 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 62c909bdc2a44a3499bd6c78f69ba808,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777330608901}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777332402469
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_Name
+      value: House 2 Wall 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 9.032318
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1907997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 11.948715
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_RootOrder
+      value: 23
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+--- !u!4 &1252409777332003749 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777332402469}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777365231507
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_Name
+      value: House 2 Roof Ledge 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 21.232315
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 12.170799
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.2072754
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_RootOrder
+      value: 59
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+--- !u!4 &1252409777365105939 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777365231507}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777370286172
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 25
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.082321
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.1908
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 12.092728
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 47
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409777370682076 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777370286172}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777394898226
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 17
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 15.062317
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.4807997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 12.102722
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 39
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409777395290034 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777394898226}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777401656298
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 34
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 11.962326
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.150801
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 12.092728
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 52
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409777402046826 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777401656298}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777477113678
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 6f69cb6189028b94b9fe77f19d5a3178, type: 3}
+      propertyPath: m_Name
+      value: House 2 Roof End Closing 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 6f69cb6189028b94b9fe77f19d5a3178, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 15.033325
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 6f69cb6189028b94b9fe77f19d5a3178, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 15.191799
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 6f69cb6189028b94b9fe77f19d5a3178, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 11.950714
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 6f69cb6189028b94b9fe77f19d5a3178, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.000000015454324
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 6f69cb6189028b94b9fe77f19d5a3178, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.707106
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 6f69cb6189028b94b9fe77f19d5a3178, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.000000015454294
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 6f69cb6189028b94b9fe77f19d5a3178, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071076
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 6f69cb6189028b94b9fe77f19d5a3178, type: 3}
+      propertyPath: m_RootOrder
+      value: 67
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 6f69cb6189028b94b9fe77f19d5a3178, type: 3}
+--- !u!4 &1252409777476718030 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 6f69cb6189028b94b9fe77f19d5a3178,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777477113678}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777496173964
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.1223297
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.010799
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.07272339
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 63
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409777496307468 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777496173964}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777514765896
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_Name
+      value: House 2 X Wall 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 9.089325
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.215799
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.093277
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_RootOrder
+      value: 12
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+--- !u!4 &1252409777514366152 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777514765896}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777523476069
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.082321
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1907997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 12.092728
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 24
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409777523612901 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777523476069}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777524111316
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_Name
+      value: House 2 X Wall 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 24.078323
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.215799
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3.008728
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0000014092296
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.70710695
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.00000166893
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_RootOrder
+      value: 16
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+--- !u!4 &1252409777523977556 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777524111316}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777526067571
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_Name
+      value: House 2 Wall 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 21.032318
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1907997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.0472717
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.49999842
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.50000167
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.5000017
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.4999983
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_RootOrder
+      value: 8
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+--- !u!4 &1252409777526197235 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777526067571}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777558492297
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_Name
+      value: House 2 Roof Ledge 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 21.232315
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 12.170799
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 12.102722
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_RootOrder
+      value: 54
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+--- !u!4 &1252409777558883849 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777558492297}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777592896363
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 27
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 24.072327
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.1908
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.07428
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 49
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409777592504811 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777592896363}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777675597434
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 36
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 15.012329
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 12.170799
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.2072754
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 57
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.1155356
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409777675463930 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777675597434}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777684756991
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 62c909bdc2a44a3499bd6c78f69ba808, type: 3}
+      propertyPath: m_Name
+      value: House 2 Right down 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 62c909bdc2a44a3499bd6c78f69ba808, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 8.353317
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 62c909bdc2a44a3499bd6c78f69ba808, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 14.810801
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 62c909bdc2a44a3499bd6c78f69ba808, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.9527283
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 62c909bdc2a44a3499bd6c78f69ba808, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.000000015454262
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 62c909bdc2a44a3499bd6c78f69ba808, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7071092
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 62c909bdc2a44a3499bd6c78f69ba808, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.000000015454354
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 62c909bdc2a44a3499bd6c78f69ba808, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.7071043
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 62c909bdc2a44a3499bd6c78f69ba808, type: 3}
+      propertyPath: m_RootOrder
+      value: 65
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62c909bdc2a44a3499bd6c78f69ba808, type: 3}
+--- !u!4 &1252409777685144447 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 62c909bdc2a44a3499bd6c78f69ba808,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777684756991}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777694686072
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 28
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 24.072327
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.0888
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 12.207718
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 58
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409777694286328 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777694686072}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777701599953
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 9.062317
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.4807997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.1572723
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 35
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409777701986385 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777701599953}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777777606345
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 24.192322
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.4807997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3.0127258
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.000000067055225
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.0000016006153
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 42
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409777777992777 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777777606345}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777806556909
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 19
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 24.192322
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.4807997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -2.9872742
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.000000067055225
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.0000016006153
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 43
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409777806681197 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777806556909}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777818407362
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_Name
+      value: House 2 X Wall 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 24.078323
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.215799
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 9.008728
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0000015497208
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.0000015497208
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_RootOrder
+      value: 17
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+--- !u!4 &1252409777818012482 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777818407362}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409777839153509
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_Name
+      value: House 2 Wall Window 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 24.032318
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1907997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 8.952728
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.000000015454342
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.70710516
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.000000015454278
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071084
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_RootOrder
+      value: 5
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+--- !u!4 &1252409777839029221 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409777839153509}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778012283292
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_Name
+      value: House 2 X Wall 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 20.97232
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.2108
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 11.992722
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.5000005
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.49999955
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.49999964
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5000004
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_RootOrder
+      value: 21
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+--- !u!4 &1252409778012158748 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778012283292}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778019465681
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_Name
+      value: House 2 Wall 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.032318
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1907997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.9527283
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+--- !u!4 &1252409778019590993 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778019465681}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778034795935
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 13
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 21.062317
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.4807997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.1572723
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 37
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409778034671391 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778034795935}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778042763665
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 33
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 18.042328
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.150801
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 12.092728
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 53
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409778042364689 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778042763665}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778057161287
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 24.072327
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1907997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 12.207718
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 29
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409778057294023 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778057161287}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778092572008
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 35
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 15.012329
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 12.170799
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 12.101715
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 56
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.1155356
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409778092173288 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778092572008}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778146782893
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.082321
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1907997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.07272339
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 26
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409778146915373 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778146782893}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778179307816
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 29
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.1223297
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.090799
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 6.002716
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 64
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409778179433384 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778179307816}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778217004274
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 26
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.082321
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.1908
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.117279
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 48
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409778217399922 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778217004274}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778249173515
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_Name
+      value: House 2 X Wall 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 5.986328
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.215799
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 8.892715
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_RootOrder
+      value: 18
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+--- !u!4 &1252409778249044107 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778249173515}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778274834014
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 16
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 9.062317
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.4807997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 12.102722
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 40
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409778274700510 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778274834014}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778278179564
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 38
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 24.052322
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.070801
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 5.8927155
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 61
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409778277791852 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778278179564}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778333593702
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 21
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 24.192322
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.4807997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 9.012726
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.000000067055225
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.0000016006153
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 41
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409778333461222 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778333593702}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778373022518
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.082321
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1907997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.117279
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 32
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409778372626870 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778373022518}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778425090156
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 18
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 21.062317
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.4807997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 12.102722
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 38
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409778425481964 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778425090156}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778445229048
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_Name
+      value: House 2 X Wall 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 5.986328
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.2118
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.8947144
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_RootOrder
+      value: 73
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+--- !u!4 &1252409778445091192 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778445229048}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778505490453
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 24.072327
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1907997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.027282715
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 30
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409778505628309 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778505490453}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778528316252
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 31
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 18.082321
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.080801
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.117279
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 51
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409778527924700 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778528316252}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778543439456
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_Name
+      value: House 2 X Wall 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 14.976318
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.215799
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 11.995728
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.49999943
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.49999943
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_RootOrder
+      value: 20
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+--- !u!4 &1252409778543047904 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778543439456}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778556798854
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 066385cba3ae7124fb64570a1b8c9db2, type: 3}
+      propertyPath: m_Name
+      value: House 2 Down End Right Roof 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 066385cba3ae7124fb64570a1b8c9db2, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 8.354324
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 066385cba3ae7124fb64570a1b8c9db2, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 14.810801
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 066385cba3ae7124fb64570a1b8c9db2, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 9.962723
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 066385cba3ae7124fb64570a1b8c9db2, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.000000015454324
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 066385cba3ae7124fb64570a1b8c9db2, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.707106
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 066385cba3ae7124fb64570a1b8c9db2, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.000000015454294
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 066385cba3ae7124fb64570a1b8c9db2, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071076
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 066385cba3ae7124fb64570a1b8c9db2, type: 3}
+      propertyPath: m_RootOrder
+      value: 76
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 066385cba3ae7124fb64570a1b8c9db2, type: 3}
+--- !u!4 &1252409778556935430 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 066385cba3ae7124fb64570a1b8c9db2,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778556798854}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778566822482
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_Name
+      value: House 2 X Wall 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 5.986328
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.215799
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -3.1032715
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_RootOrder
+      value: 11
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+--- !u!4 &1252409778566947026 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778566822482}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778593904968
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_Name
+      value: House 2 Wall 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 24.032318
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1907997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.9527283
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.0000015497208
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.0000015497208
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_RootOrder
+      value: 6
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+--- !u!4 &1252409778594292680 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778593904968}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778671892485
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_Name
+      value: House 2 Roof Ledge 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 8.772324
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 12.170799
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.2072754
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.49999836
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.49999952
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.50000167
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+      propertyPath: m_RootOrder
+      value: 60
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dbfc5368ba7d2e84ab8d351fa12a953d, type: 3}
+--- !u!4 &1252409778671493765 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: dbfc5368ba7d2e84ab8d351fa12a953d,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778671892485}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778764447280
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 6f69cb6189028b94b9fe77f19d5a3178, type: 3}
+      propertyPath: m_Name
+      value: House 2 Roof End Closing 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 6f69cb6189028b94b9fe77f19d5a3178, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 15.032318
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 6f69cb6189028b94b9fe77f19d5a3178, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 15.1908
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 6f69cb6189028b94b9fe77f19d5a3178, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.0472717
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 6f69cb6189028b94b9fe77f19d5a3178, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.000000015454324
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 6f69cb6189028b94b9fe77f19d5a3178, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.707106
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 6f69cb6189028b94b9fe77f19d5a3178, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.000000015454294
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 6f69cb6189028b94b9fe77f19d5a3178, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071076
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 6f69cb6189028b94b9fe77f19d5a3178, type: 3}
+      propertyPath: m_RootOrder
+      value: 70
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 6f69cb6189028b94b9fe77f19d5a3178, type: 3}
+--- !u!4 &1252409778764571824 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 6f69cb6189028b94b9fe77f19d5a3178,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778764447280}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778822738925
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_Name
+      value: House 2 X Wall 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 21.089325
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.215799
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.093277
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.5000005
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.49999952
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.49999955
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.50000054
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+      propertyPath: m_RootOrder
+      value: 14
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de24aa2f70618fe4690c616d6164077b, type: 3}
+--- !u!4 &1252409778822605165 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: de24aa2f70618fe4690c616d6164077b,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778822738925}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778825949697
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: c6479c7dc4e8d15409fde32772e46abc, type: 3}
+      propertyPath: m_Name
+      value: House 2 Down End Left Roof 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: c6479c7dc4e8d15409fde32772e46abc, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 21.712326
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: c6479c7dc4e8d15409fde32772e46abc, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 14.810801
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: c6479c7dc4e8d15409fde32772e46abc, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 9.962723
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: c6479c7dc4e8d15409fde32772e46abc, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.000000015454324
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: c6479c7dc4e8d15409fde32772e46abc, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.707106
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: c6479c7dc4e8d15409fde32772e46abc, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.000000015454294
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: c6479c7dc4e8d15409fde32772e46abc, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071076
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: c6479c7dc4e8d15409fde32772e46abc, type: 3}
+      propertyPath: m_RootOrder
+      value: 75
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: c6479c7dc4e8d15409fde32772e46abc, type: 3}
+--- !u!4 &1252409778825816193 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: c6479c7dc4e8d15409fde32772e46abc,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778825949697}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778863469772
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: edf0aacccc6120040844ce28232d8c8f, type: 3}
+      propertyPath: m_Name
+      value: House 2 Top End Roof 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: edf0aacccc6120040844ce28232d8c8f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 15.032318
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: edf0aacccc6120040844ce28232d8c8f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 19.8458
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: edf0aacccc6120040844ce28232d8c8f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -4.0592804
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: edf0aacccc6120040844ce28232d8c8f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.000000015454324
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: edf0aacccc6120040844ce28232d8c8f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.707106
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: edf0aacccc6120040844ce28232d8c8f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.000000015454296
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: edf0aacccc6120040844ce28232d8c8f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071076
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: edf0aacccc6120040844ce28232d8c8f, type: 3}
+      propertyPath: m_RootOrder
+      value: 66
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: edf0aacccc6120040844ce28232d8c8f, type: 3}
+--- !u!4 &1252409778863861324 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: edf0aacccc6120040844ce28232d8c8f,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778863469772}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778914124996
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 53e4e86cc43b68c4e86c90b50593fad7, type: 3}
+      propertyPath: m_Name
+      value: House 2 Wall Door 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 53e4e86cc43b68c4e86c90b50593fad7, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 15.032318
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 53e4e86cc43b68c4e86c90b50593fad7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1907997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 53e4e86cc43b68c4e86c90b50593fad7, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 11.962723
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 53e4e86cc43b68c4e86c90b50593fad7, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.000000021855694
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 53e4e86cc43b68c4e86c90b50593fad7, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.0000011026858
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 53e4e86cc43b68c4e86c90b50593fad7, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -1.7352371e-14
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 53e4e86cc43b68c4e86c90b50593fad7, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 53e4e86cc43b68c4e86c90b50593fad7, type: 3}
+      propertyPath: m_RootOrder
+      value: 3
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 53e4e86cc43b68c4e86c90b50593fad7, type: 3}
+--- !u!4 &1252409778913738308 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 53e4e86cc43b68c4e86c90b50593fad7,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778914124996}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778923537221
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 24.072327
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1907997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 5.8927155
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 28
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409778923149765 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778923537221}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778945793185
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 14
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 15.062317
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.4807997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.1572723
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 36
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409778945918497 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778945793185}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778946992643
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_Name
+      value: House 2 Wall 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 21.032318
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1907997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 11.948715
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_RootOrder
+      value: 4
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+--- !u!4 &1252409778946863235 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778946992643}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409778980546625
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_Name
+      value: House 2 Wall 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 9.032318
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1907997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.0472717
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.49999946
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+      propertyPath: m_RootOrder
+      value: 10
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7892f43b184f33a4d840beda148aa7d7, type: 3}
+--- !u!4 &1252409778980418241 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 7892f43b184f33a4d840beda148aa7d7,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409778980546625}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409779005794790
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_Name
+      value: House 2 Wall Window 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.032318
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1907997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 8.952728
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.000000015454312
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.000000015454312
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_RootOrder
+      value: 2
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+--- !u!4 &1252409779005666150 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409779005794790}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409779010202498
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_Name
+      value: House 2 Wall Window 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 24.032318
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1907997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -3.0472717
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.000000015454347
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.70710516
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.00000001545428
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071084
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_RootOrder
+      value: 7
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+--- !u!4 &1252409779010597122 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409779010202498}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409779027756575
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.082321
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1907997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 6.002716
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 25
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409779027631263 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409779027756575}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409779034685603
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 066385cba3ae7124fb64570a1b8c9db2, type: 3}
+      propertyPath: m_Name
+      value: House 2 Down End Right Roof 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 066385cba3ae7124fb64570a1b8c9db2, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 21.711319
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 066385cba3ae7124fb64570a1b8c9db2, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 14.809799
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 066385cba3ae7124fb64570a1b8c9db2, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -4.0592804
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 066385cba3ae7124fb64570a1b8c9db2, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.000000015454324
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 066385cba3ae7124fb64570a1b8c9db2, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.707106
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 066385cba3ae7124fb64570a1b8c9db2, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.000000015454294
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 066385cba3ae7124fb64570a1b8c9db2, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071076
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 066385cba3ae7124fb64570a1b8c9db2, type: 3}
+      propertyPath: m_RootOrder
+      value: 72
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 066385cba3ae7124fb64570a1b8c9db2, type: 3}
+--- !u!4 &1252409779034298915 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 066385cba3ae7124fb64570a1b8c9db2,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409779034685603}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409779063588255
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 18.082321
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1907997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.117279
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 34
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409779063201567 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409779063588255}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409779077633096
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_Name
+      value: House 2 Wall Window 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.032318
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1907997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -3.0472717
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.000000015454312
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.000000015454312
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+      propertyPath: m_RootOrder
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7356bbc23794ce2448782c8f20723cc6, type: 3}
+--- !u!4 &1252409779077500616 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 7356bbc23794ce2448782c8f20723cc6,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409779077633096}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1252409779143495189
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1252409778247417683}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_Name
+      value: house 2 Ledge 23
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 5.912323
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.4807997
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3.0127258
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.000000067055225
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.0000016006153
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+      propertyPath: m_RootOrder
+      value: 45
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b44631252671d245a37e16e8b833830, type: 3}
+--- !u!4 &1252409779143627925 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 0b44631252671d245a37e16e8b833830,
+    type: 3}
+  m_PrefabInstance: {fileID: 1252409779143495189}
+  m_PrefabAsset: {fileID: 0}

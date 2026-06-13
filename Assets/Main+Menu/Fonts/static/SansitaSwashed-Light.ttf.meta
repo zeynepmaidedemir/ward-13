@@ -1,0 +1,26 @@
+fileFormatVersion: 2
+guid: 15242ed4f49cfbe47835431750539723
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: Sansita Swashed
+  fontNames:
+  - Sansita Swashed
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: f2e0ca70750f6e04399166f7d6d62385, type: 3}
+  - {fileID: 12800000, guid: 82da6f88ddcb1ba4994c243c04bccbec, type: 3}
+  - {fileID: 12800000, guid: e15d3b3c9f2bf454eae0becf3a12dc59, type: 3}
+  - {fileID: 12800000, guid: 7048e29f51123534fba13d97de575a73, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

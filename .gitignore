@@ -1,0 +1,50 @@
+# Unity generated / build folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+
+# IDE / editor
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+
+# Unity crash logs
+sysinfo.txt
+*.stackdump
+crashlytics-build.properties
+
+# Heavy third-party binary assets excluded to keep the repo within
+# GitHub's free limits (~4.9 GB of textures/models otherwise). The C#
+# source, scenes, prefabs and project settings are all kept.
+*.tif
+*.tiff
+*.tga
+*.psd
+*.fbx
+*.FBX
+*.png
+*.zip
